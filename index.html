@@ -1,0 +1,400 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday HALLOSH</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-card">
+            <h2>Preparing your surprise...</h2>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Hearts -->
+    <div class="hearts-container"></div>
+
+    <!-- Progress -->
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <!-- LOGIN PAGE -->
+    <section class="page active" id="login-page">
+        <div class="glass-card">
+
+            <h1>A Little Surprise Made Just For You</h1>
+
+            <p>Enter The Secret Code</p>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Secret Code"
+            >
+
+            <button onclick="checkPassword()">
+                Enter
+            </button>
+
+            <p id="error-message"></p>
+
+        </div>
+    </section>
+
+    <!-- WELCOME PAGE -->
+    <section class="page" id="welcome-page">
+
+        <div class="glass-card">
+
+            <h1>Happy Birthday HALLOSH</h1>
+
+            <p class="birthday-date">
+                23 August 2006
+            </p>
+
+            <div class="counter-box">
+
+                <h3>
+                    Days Until HALLOSH's Birthday
+                </h3>
+
+                <div id="birthday-counter">
+                    Loading...
+                </div>
+
+            </div>
+
+            <button onclick="nextPage('question1-page')">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- QUESTION 1 -->
+    <section class="page" id="question1-page">
+
+        <div class="glass-card">
+
+            <h2>
+                When will you finally admit that you like me?
+            </h2>
+
+            <div class="answers">
+
+                <button onclick="nextPage('songs-page')">
+                    Soon my love
+                </button>
+
+                <button onclick="nextPage('songs-page')">
+                    Very soon my love
+                </button>
+
+                <button onclick="nextPage('songs-page')">
+                    Soon, obviously
+                </button>
+
+                <button onclick="nextPage('songs-page')">
+                    Soon, my favorite person
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SONGS -->
+    <section class="page" id="songs-page">
+
+        <div class="glass-card large-card">
+
+            <h2>Songs That Remind Me Of You</h2>
+
+            <div class="song-grid">
+
+                <div class="song-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f"
+                        alt="Song 1"
+                    >
+
+                    <h3>Song One</h3>
+
+                    <p>
+                        This song always makes me think of you.
+                    </p>
+
+                    <a
+                        id="song1-link"
+                        href="https://youtube.com/watch?v=SONG1"
+                        target="_blank"
+                    >
+                        Play Song
+                    </a>
+
+                </div>
+
+                <div class="song-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1511379938547-c1f69419868d"
+                        alt="Song 2"
+                    >
+
+                    <h3>Song Two</h3>
+
+                    <p>
+                        And this one describes exactly how I feel.
+                    </p>
+
+                    <a
+                        id="song2-link"
+                        href="https://youtube.com/watch?v=SONG2"
+                        target="_blank"
+                    >
+                        Play Song
+                    </a>
+
+                </div>
+
+            </div>
+
+            <button onclick="nextPage('question2-page')">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- QUESTION 2 -->
+    <section class="page" id="question2-page">
+
+        <div class="glass-card">
+
+            <h2>
+                Who is the prettiest girl in the world?
+            </h2>
+
+            <div class="answers">
+
+                <button onclick="nextPage('gifts-page')">
+                    Me
+                </button>
+
+                <button onclick="nextPage('gifts-page')">
+                    Definitely me
+                </button>
+
+                <button onclick="nextPage('gifts-page')">
+                    Obviously me
+                </button>
+
+                <button onclick="nextPage('gifts-page')">
+                    Still me
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GIFTS -->
+    <section class="page" id="gifts-page">
+
+        <div class="glass-card large-card">
+
+            <h2>Five Little Reasons</h2>
+
+            <div class="gift-grid">
+
+                <div class="gift-card">
+                    <img src="https://picsum.photos/400/300?1">
+                    <h3>Gift #1</h3>
+                    <p>I got this because it instantly reminded me of your smile.</p>
+                </div>
+
+                <div class="gift-card">
+                    <img src="https://picsum.photos/400/300?2">
+                    <h3>Gift #2</h3>
+                    <p>Because I know how much you love things like this.</p>
+                </div>
+
+                <div class="gift-card">
+                    <img src="https://picsum.photos/400/300?3">
+                    <h3>Gift #3</h3>
+                    <p>This one felt like it had your name written on it.</p>
+                </div>
+
+                <div class="gift-card">
+                    <img src="https://picsum.photos/400/300?4">
+                    <h3>Gift #4</h3>
+                    <p>I wanted something that would always remind you of me.</p>
+                </div>
+
+                <div class="gift-card">
+                    <img src="https://picsum.photos/400/300?5">
+                    <h3>Gift #5</h3>
+                    <p>I saved the best one for last.</p>
+                </div>
+
+            </div>
+
+            <button onclick="nextPage('question3-page')">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- QUESTION 3 -->
+    <section class="page" id="question3-page">
+
+        <div class="glass-card">
+
+            <h2>
+                How much do I love you?
+            </h2>
+
+            <div class="answers">
+
+                <button onclick="nextPage('letter-page')">
+                    More than words can explain
+                </button>
+
+                <button onclick="nextPage('letter-page')">
+                    More than yesterday
+                </button>
+
+                <button onclick="nextPage('letter-page')">
+                    More than I can describe
+                </button>
+
+                <button onclick="nextPage('letter-page')">
+                    More than you'll ever know
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LETTER -->
+    <section class="page" id="letter-page">
+
+        <div class="glass-card letter-card">
+
+            <h2>A Letter For You</h2>
+
+            <button onclick="openLetter()">
+                Open Letter
+            </button>
+
+            <div id="letter-content">
+
+                <p>
+                    Happy Birthday, HALLOSH.
+                </p>
+
+                <p>
+                    Today is more than just another date on the calendar.
+                </p>
+
+                <p>
+                    It's the day someone truly special came into this world.
+                </p>
+
+                <p>
+                    Thank you for every smile, every conversation,
+                    every memory, and every moment that has made
+                    life a little brighter.
+                </p>
+
+                <p>
+                    You have a way of making ordinary days feel
+                    special without even trying.
+                </p>
+
+                <p>
+                    I hope this year brings you happiness,
+                    success, beautiful surprises,
+                    and everything your heart wishes for.
+                </p>
+
+                <p>
+                    Happy Birthday.
+                </p>
+
+            </div>
+
+            <button onclick="nextPage('video-page')">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FINAL VIDEO -->
+    <section class="page" id="video-page">
+
+        <div class="glass-card large-card">
+
+            <h2>One Last Thing</h2>
+
+            <iframe
+                id="final-video"
+                width="100%"
+                height="450"
+                src="https://www.youtube.com/embed/VIDEO_ID"
+                title="YouTube video"
+                frameborder="0"
+                allowfullscreen>
+            </iframe>
+
+            <button onclick="showEnding()">
+                One More Thing
+            </button>
+
+            <div id="final-message">
+
+                <h2>
+                    If I could choose one person to celebrate today,
+                    it would still be you.
+                </h2>
+
+                <p>
+                    Happy Birthday, HALLOSH.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
